@@ -200,5 +200,5 @@ Full 5-minute presenter script: [docs/demo_script.md](docs/demo_script.md).
 
 ## 12. Team Contributions (`DECODEP HACKDAY 2.0 — FOR06`)
 
-- **Team Member 1 — Project Lead & Application Developer:** *[Placeholder: Insert Name / Role Details]*
-- **Team Member 2 — Document Processing & Retrieval Developer:** *[Placeholder: Insert Name / Role Details]*
+- **Team Member 1 — Project Lead & Application Developer:** Kader Safeer Ahamed *(Streamlit UI, SQLite & Case Management, QA Testing, and Hackathon Presentation)*
+- **Team Member 2 — Document Processing & Retrieval Developer:** Mohamed Ameerudeen *(PDF/DOCX/TXT Extraction, Chunking, TF-IDF Retrieval, Grounded AI Engine & Citations)*
