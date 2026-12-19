@@ -1,0 +1,60 @@
+INTERNAL EMAIL ARCHIVE — NORTHBRIDGE PRECISION LABS
+======================================================================
+Case Title: Demo Case 001
+Case Reference ID: CASE-2026-001
+Document Type: Email Record (Exported Thread Archive)
+
+--- EMAIL 1 ---
+From: Dr. Elena Vance <elena.vance@northbridgelabs.example>
+To: building-c-staff@northbridgelabs.example
+Date: 11 December 2026, 16:40
+Subject: Weekend Audit Restriction — Prototype Bay 3B (12–13 Dec)
+
+Team,
+Please note that Prototype Bay 3B will undergo a physical calibration audit
+from Friday 11 December at 20:00 through Sunday 13 December at 20:00. During
+this window, only Meera Nair (Facilities & Security) and I are authorized to
+enter Prototype Bay 3B. IT has been asked to temporarily suspend weekend
+badge access for all other engineering staff on Door BAY-3B-MAIN.
+Regards,
+Dr. Elena Vance, Lab Director
+
+--- EMAIL 2 ---
+From: Rohan Kulkarni <rohan.kulkarni@northbridgelabs.example>
+To: Vikram Sethi <vikram.sethi@northbridgelabs.example>
+Date: 12 December 2026, 14:10
+Subject: Re: Weekend badge access check (Badge NB-4082)
+
+Hi Vikram,
+Quick question—was my badge NB-4082 already deactivated for Prototype Bay 3B
+this weekend? I accidentally left my personal diagnostic notebook on Bench 2
+inside Bay 3B yesterday afternoon and wanted to check if I need Security to
+escort me in next week, or if access is still active today.
+Thanks,
+Rohan
+
+--- EMAIL 3 ---
+From: Vikram Sethi <vikram.sethi@northbridgelabs.example>
+To: Rohan Kulkarni <rohan.kulkarni@northbridgelabs.example>
+Date: 12 December 2026, 14:32
+Subject: Re: Weekend badge access check (Badge NB-4082)
+
+Hi Rohan,
+Our access-control sync server has a scheduled firmware patch pending until
+Sunday night, so IT has not yet processed the weekend restriction list for
+Door BAY-3B-MAIN. Technically your badge is still active, though per Dr.
+Vance's notice please do not enter Bay 3B without Meera's clearance.
+Best,
+Vikram Sethi, IT Infrastructure Lead
+
+--- EMAIL 4 ---
+From: Meera Nair <meera.nair@northbridgelabs.example>
+To: facilities-desk@northbridgelabs.example
+Date: 12 December 2026, 17:15
+Subject: Maintenance Ticket FAC-904 — Corridor B Lighting Relay
+
+Log note for weekend duty:
+Ticket FAC-904 remains open for Corridor B (West Wing, Ground Floor) due to a
+faulty lighting relay switch. East Corridor (Second Floor, Building C) passed
+scheduled electrical inspection at 16:50 with zero faults.
+Meera Nair

@@ -1,0 +1,28 @@
+BUILDING C ELECTRONIC SECURITY & ACCESS ACTIVITY LOG
+======================================================================
+Case Title: Demo Case 001
+Case Reference ID: CASE-2026-001
+Document Type: Activity Log
+System: Northbridge AccessControl v4.2 (Portside Facility — Building C)
+Log Date: 12 December 2026 (All timestamps in 24-hour local time, IST)
+
+TIMESTAMP | READER / SENSOR ID      | BADGE / SOURCE | EVENT DETAIL
+----------|-------------------------|----------------|------------------------------------------
+18:05:11  | CHEM-3A-MAIN            | NB-3319        | Access GRANTED (Priya Deshmukh)
+19:12:04  | MAIN-LOBBY-IN           | NB-1004        | Access GRANTED (Meera Nair — patrol)
+19:28:40  | MAIN-LOBBY-OUT          | NB-1004        | Access GRANTED (Meera Nair — exit)
+21:14:52  | MAIN-LOBBY-IN           | NB-4082        | Access GRANTED (Rohan Kulkarni)
+21:18:09  | BAY-3B-MAIN             | NB-4082        | Access GRANTED (Prototype Bay 3B Entry)
+21:31:45  | CHEM-3A-MAIN            | NB-3319        | Door opened from inside (exit event)
+21:42:18  | ELEVATOR-2F-LOBBY       | NB-3319        | Call / Floor access logged (Priya Deshmukh)
+21:43:50  | MAIN-LOBBY-OUT          | NB-3319        | Access GRANTED (Priya Deshmukh — exit)
+22:05:14  | EAST-STAIR-TURNSTILE    | NB-4082        | Exit GRANTED (East Stairwell Ground Exit)
+22:06:02  | MAIN-LOBBY-OUT          | NB-4082        | Perimeter turnstile exit logged
+22:45:00  | BAY-3B-LOCKER4-SENSOR   | SENSOR-L4      | Delayed cabinet tamper audit alert triggered
+22:55:12  | SOC-DISPATCH-TERMINAL   | SYSTEM         | Meera Nair initiated Portside Precinct call
+
+SYSTEM INTEGRITY NOTES:
+- No badge events were recorded at EAST-STAIR-TURNSTILE between 21:30:00 and
+  22:00:00 on 12 December 2026.
+- Clock synchronization across all Building C badge readers verified against
+  NTP server at 12:00:00 on 12 December 2026 (drift < 1 second).

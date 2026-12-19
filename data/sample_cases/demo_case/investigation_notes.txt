@@ -1,0 +1,45 @@
+INVESTIGATOR WORKING NOTES — PORTSIDE PRECINCT
+======================================================================
+Case Title: Demo Case 001
+Case Reference ID: CASE-2026-001
+Document Type: Investigation Notes
+Prepared By: Inspector Aravind Menon
+Last Updated: 13 December 2026 at 14:20
+
+1. CCTV FRAME REVIEW (HALLWAY CAMERA CAM-03 — EAST CORRIDOR, 2F)
+Reviewed exported video from Camera CAM-03 positioned above the East Corridor
+junction near Prototype Bay 3B:
+- 21:17:45: Individual wearing a dark grey hooded windbreaker walks north along
+  the East Corridor toward Door BAY-3B-MAIN. Face obscured by hood angle.
+- 21:18:10: Same individual badges into Prototype Bay 3B (corresponds to
+  electronic log timestamp 21:18:09 for Badge NB-4082).
+- 22:03:55: Individual exits Prototype Bay 3B carrying a matte black padded
+  laptop case under their left arm. No red duffel bag is visible in any frame
+  from CAM-03.
+- 22:04:20: Individual pushes through the East Stairwell door.
+- Note: Between 21:39:00 and 21:43:00, CAM-03 shows only Priya Deshmukh walking
+  quickly from Room 3A toward the elevator lobby at 21:41:10. No other person
+  is visible in the East Corridor during the 21:39–21:43 window.
+
+2. CROSS-CHECK OBSERVATIONS & UNRESOLVED DISCREPANCIES (REQUIRES FOLLOW-UP)
+- Discrepancy A (Exit Timing): Priya Deshmukh estimated seeing someone push
+  through the East Stairwell door around 21:40, yet CAM-03 shows nobody in
+  that corridor segment at 21:40 other than Priya herself at 21:41:10, and
+  Badge NB-4082 exited EAST-STAIR-TURNSTILE at 22:05:14.
+- Discrepancy B (Bag Description): Witness described a bright red nylon duffel
+  bag, whereas CAM-03 footage at 22:03:55 shows a matte black padded laptop
+  case.
+- Discrepancy C (Corridor Lighting): Witness stated East Corridor lights were
+  completely off around 21:40, whereas email ticket FAC-904 confirms East
+  Corridor passed inspection at 16:50 and Police Report records lights fully
+  operational at 23:15. (Note: CAM-03 footage shows normal corridor illumination
+  throughout 21:15–22:15.)
+
+3. NEXT STEPS
+- Schedule formal interview with Rohan Kulkarni regarding Badge NB-4082 use
+  and his diagnostic notebook claim.
+- Obtain written statement from IT Lead Vikram Sethi regarding the access-control
+  patch delay.
+- Do not treat preliminary CCTV or badge matches as conclusive proof until
+  badge possession is verified (e.g., whether Badge NB-4082 could have been
+  borrowed or cloned).

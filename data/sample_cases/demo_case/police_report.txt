@@ -1,0 +1,49 @@
+PORTSIDE PRECINCT — INCIDENT & PRELIMINARY INVESTIGATION REPORT
+======================================================================
+Case Title: Demo Case 001
+Case Reference ID: CASE-2026-001
+Document Type: Police Report
+Reporting Officer: Inspector Aravind Menon (Badge #PSP-319)
+Date of Report: 13 December 2026
+Incident Date: 12 December 2026
+Location: Northbridge Precision Labs, Building C, East Wing (Prototype Bay 3B),
+          740 Harbor Industrial Way, Portside District
+
+1. INCIDENT SUMMARY
+On 12 December 2026 at 22:55, Portside Precinct Dispatch received an automated
+and supervisor-verified intrusion report from Meera Nair, Facilities & Security
+Supervisor at Northbridge Precision Labs. Inspector Aravind Menon arrived at
+Building C at 23:15 to conduct an initial scene assessment.
+
+Preliminary inspection confirmed that the incident occurred inside Prototype
+Bay 3B on the second floor of the East Wing. No signs of forced entry, broken
+locks, or damaged glass partitions were observed on the main entry door
+(Door ID: BAY-3B-MAIN).
+
+2. MISSING EQUIPMENT & SCENE OBSERVATIONS
+Upon joint inspection with Lab Director Dr. Elena Vance at 23:40, Locker 4
+inside Prototype Bay 3B was found unlocked. One sealed optical calibration
+unit, designated Module MOD-X9 (Asset Tag: ASSET-7714), was confirmed missing
+from Locker 4. Two adjacent diagnostic oscilloscopes in Locker 4 remained
+untouched.
+
+Electronic access records supplied at the scene showed that Badge NB-4082,
+assigned in the HR roster to Junior Firmware Engineer Rohan Kulkarni, was
+used to unlock Door BAY-3B-MAIN at 21:18 on 12 December 2026.
+
+3. CORRIDOR & FACILITY CONDITION AT ARRIVAL
+At 23:15, Inspector Menon inspected the East Corridor outside Prototype Bay 3B
+and the adjacent East Stairwell landing. All East Corridor ceiling lights were
+fully operational and switched on, with no tripped breakers or maintenance
+fault indicators on the corridor distribution panel.
+
+4. EVIDENCE COLLECTED ON SCENE
+- Certified export of Building C electronic badge access logs (12 Dec 2026).
+- Initial written witness statement from Evening Lab Technician Priya Deshmukh.
+- Security camera clip reference from Hallway Camera CAM-03 (21:00 to 22:30).
+- Swab check of Locker 4 latch handle (no identifiable prints recovered due to
+  smudged nitrile glove impressions).
+
+5. PRELIMINARY STATUS
+Rohan Kulkarni has not yet been formally interviewed. Findings in this report
+reflect initial scene observations and remain subject to ongoing verification.
