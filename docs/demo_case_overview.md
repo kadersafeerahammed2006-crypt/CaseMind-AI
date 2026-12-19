@@ -20,11 +20,11 @@
 | **Dr. Elena Vance** | Lab Director | `elena.vance@northbridgelabs.example` |
 
 ## 3. Document Set (`data/sample_cases/demo_case/`)
-1. [police_report.txt](file:///c:/Users/acer/OneDrive/Desktop/CaseMind-AI/data/sample_cases/demo_case/police_report.txt) — Initial scene inspection, missing asset (`MOD-X9`, `ASSET-7714`), Badge `NB-4082` identification, and East Corridor condition at 23:15.
-2. [witness_statement.txt](file:///c:/Users/acer/OneDrive/Desktop/CaseMind-AI/data/sample_cases/demo_case/witness_statement.txt) — Formal statement by Priya Deshmukh describing exiting Room 3A around 21:40 and seeing an individual in the East Corridor.
-3. [email_record.txt](file:///c:/Users/acer/OneDrive/Desktop/CaseMind-AI/data/sample_cases/demo_case/email_record.txt) — Weekend audit restriction notice, Rohan Kulkarni's badge inquiry, Vikram Sethi's reply about the pending server firmware patch, and Facilities Ticket `FAC-904`.
-4. [activity_log.txt](file:///c:/Users/acer/OneDrive/Desktop/CaseMind-AI/data/sample_cases/demo_case/activity_log.txt) — Timestamped access-control events for Building C on 12 December 2026.
-5. [investigation_notes.txt](file:///c:/Users/acer/OneDrive/Desktop/CaseMind-AI/data/sample_cases/demo_case/investigation_notes.txt) — CCTV (`CAM-03`) frame review, cross-check observations, and unresolved discrepancies.
+1. [police_report.txt](../data/sample_cases/demo_case/police_report.txt) — Initial scene inspection, missing asset (`MOD-X9`, `ASSET-7714`), Badge `NB-4082` identification, and East Corridor condition at 23:15.
+2. [witness_statement.txt](../data/sample_cases/demo_case/witness_statement.txt) — Formal statement by Priya Deshmukh describing exiting Room 3A around 21:40 and seeing an individual in the East Corridor.
+3. [email_record.txt](../data/sample_cases/demo_case/email_record.txt) — Weekend audit restriction notice, Rohan Kulkarni's badge inquiry, Vikram Sethi's reply about the pending server firmware patch, and Facilities Ticket `FAC-904`.
+4. [activity_log.txt](../data/sample_cases/demo_case/activity_log.txt) — Timestamped access-control events for Building C on 12 December 2026.
+5. [investigation_notes.txt](../data/sample_cases/demo_case/investigation_notes.txt) — CCTV (`CAM-03`) frame review, cross-check observations, and unresolved discrepancies.
 
 ## 4. Established Timeline from Records
 - **11 Dec 2026, 16:40:** Dr. Elena Vance restricts Prototype Bay 3B for weekend audit (`11 Dec 20:00` to `13 Dec 20:00`); only Dr. Vance and Meera Nair are authorized (`email_record.txt`).

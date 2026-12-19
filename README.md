@@ -64,7 +64,7 @@ User → Streamlit UI (app.py, pages/*.py, modules/ui_helpers.py)
      → Assistant & Evidence Viewer UI
 ```
 
-See [docs/architecture.md](file:///c:/Users/acer/OneDrive/Desktop/CaseMind-AI/docs/architecture.md) for the full module breakdown and Mermaid diagram.
+See [docs/architecture.md](docs/architecture.md) for the full module breakdown and Mermaid diagram.
 
 ---
 
@@ -166,7 +166,7 @@ Run the full automated `pytest` suite (all tests use isolated temporary database
 .\.venv\Scripts\pytest.exe -v tests/
 ```
 
-See [docs/testing_report.md](file:///c:/Users/acer/OneDrive/Desktop/CaseMind-AI/docs/testing_report.md) for verified test results (`66 passed`).
+See [docs/testing_report.md](docs/testing_report.md) for verified test results (`66 passed`).
 
 ---
 
@@ -180,7 +180,7 @@ See [docs/testing_report.md](file:///c:/Users/acer/OneDrive/Desktop/CaseMind-AI/
    - *Conflicting Statements:* `"How does Priya Deshmukh's account of the East Corridor lighting compare with the other records?"` → flags an **Unresolved Discrepancy** without asserting either claim as proven fact.
 4. Open **Evidence Viewer** to verify exact verbatim excerpts against the full extracted document text.
 
-Full 5-minute presenter script: [docs/demo_script.md](file:///c:/Users/acer/OneDrive/Desktop/CaseMind-AI/docs/demo_script.md).
+Full 5-minute presenter script: [docs/demo_script.md](docs/demo_script.md).
 
 ---
 
